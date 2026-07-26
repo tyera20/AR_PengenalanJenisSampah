@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QCARConfig>
+  <Tracking>
+    <ImageTarget name="obat-obatan" size="100.000000 100.000000" />
+    <ImageTarget name="lampu" size="100.000000 100.000000" />
+    <ImageTarget name="kulitpisang" size="100.000000 100.000000" />
+    <ImageTarget name="kantongplastik" size="100.000000 100.000000" />
+    <ImageTarget name="daunkering" size="100.000000 100.000000" />
+    <ImageTarget name="bungkuskudapan" size="100.000000 100.000000" />
+    <ImageTarget name="botolmineral" size="100.000000 100.000000" />
+    <ImageTarget name="baterai" size="100.000000 100.000000" />
+    <ImageTarget name="apel" size="100.000000 100.000000" />
+  </Tracking>
+</QCARConfig>
